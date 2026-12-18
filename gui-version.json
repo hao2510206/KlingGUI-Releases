@@ -1,0 +1,9 @@
+{
+  "app": "KlingGUI",
+  "channel": "gui",
+  "version": "0.1.0",
+  "url": "https://github.com/hao2510206/KlingGUI-Releases/releases/download/v0.1.0/KlingGUI-0.1.0-build6.zip",
+  "filename": "KlingGUI-0.1.0-build6.zip",
+  "sha256": "7d50285c44fe539e3cbc57b7b978a20611353d382f894b93da91b0518cac821e",
+  "notes": "First portable GUI release with bundled Chromium and separate update channels."
+}

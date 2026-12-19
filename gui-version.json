@@ -1,9 +1,9 @@
 {
   "app": "KlingGUI",
   "channel": "gui",
-  "version": "0.1.5",
-  "url": "https://github.com/hao2510206/KlingGUI-Releases/releases/download/v0.1.5/KlingGUI-0.1.5.zip",
-  "filename": "KlingGUI-0.1.5.zip",
-  "sha256": "20D374D739395500B97C9AC54687C1377198E34BE733A24562727134636A37B1",
-  "notes": "ReadHotmail first; Smail1s fallback; verified checksum"
+  "version": "0.1.6",
+  "url": "https://github.com/hao2510206/KlingGUI-Releases/releases/download/v0.1.6/KlingGUI-0.1.6.zip",
+  "filename": "KlingGUI-0.1.6.zip",
+  "sha256": "C662E9FC0A6213031CA129CFF9E1B67995DDC691737105E01EB6999A29E5B275",
+  "notes": "ReadHotmail OAuth2 only; list limit fixed to 20; Smail1s fallback"
 }

@@ -1,1 +1,9 @@
-{"app":"KlingGUI","channel":"gui","version":"0.1.4","url":"https://github.com/hao2510206/KlingGUI-Releases/releases/download/v0.1.4/KlingGUI-0.1.4.zip","filename":"KlingGUI-0.1.4.zip","sha256":"F8072547F1EE37F81F7FBF06154C570C1C33AE3451C25AD4E3741E72255967B3","notes":"Fix Smail1s extra fields and Windows Unicode logging; checksum verified"}
+{
+  "app": "KlingGUI",
+  "channel": "gui",
+  "version": "0.1.5",
+  "url": "https://github.com/hao2510206/KlingGUI-Releases/releases/download/v0.1.5/KlingGUI-0.1.5.zip",
+  "filename": "KlingGUI-0.1.5.zip",
+  "sha256": "20D374D739395500B97C9AC54687C1377198E34BE733A24562727134636A37B1",
+  "notes": "ReadHotmail first; Smail1s fallback; verified checksum"
+}

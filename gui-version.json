@@ -1,9 +1,9 @@
 {
   "app": "KlingGUI",
   "channel": "gui",
-  "version": "0.1.7",
-  "url": "https://github.com/hao2510206/KlingGUI-Releases/releases/download/v0.1.7/KlingGUI-0.1.7.zip",
-  "filename": "KlingGUI-0.1.7.zip",
-  "sha256": "82AAAEBC9C2E369C87377A7C629310B8D5B6A6B3A3797DA983CFE24CD0F8A288",
-  "notes": "Tự nhận diện email KlingAI đã tồn tại và chuyển sang Sign In → Continue with email; giữ luồng CAPTCHA/email mới cho tài khoản mới"
+  "version": "0.1.8",
+  "url": "https://github.com/hao2510206/KlingGUI-Releases/releases/download/v0.1.8/KlingGUI-0.1.8.zip",
+  "filename": "KlingGUI-0.1.8.zip",
+  "sha256": "DCB664D18860A791BD7BE6FEB90B1AD1C1AB55463427563D3E9DB392958C9858",
+  "notes": "Sửa chọn đúng Sign In trong modal khi email đã tồn tại; tự chuyển sang Continue with email và đăng nhập lại"
 }
